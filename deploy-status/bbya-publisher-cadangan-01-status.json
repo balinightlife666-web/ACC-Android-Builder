@@ -1,9 +1,9 @@
 {
   "status": "FAILED_BEFORE_RECEIPT",
   "event": "schedule",
-  "runId": "48634540317",
-  "sourceHead": "7014dfa85fec82baf174ad7bcfd7d2381885ebdd",
+  "runId": "48760258780",
+  "sourceHead": "e78e248ada50f1b64c208dd382d1c8d6e102bb74",
   "bbyaRelevantCommit": "a8b3d8f64de2b76003a0ebf446724798f4f2397a",
   "changed": "true",
-  "recordedAt": "2026-12-10T19:59:15Z"
+  "recordedAt": "2026-12-11T10:05:24Z"
 }
